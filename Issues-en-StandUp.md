@@ -16,7 +16,7 @@ Deze issue heb ik opgelost door oude classnames te veranderen en nieuwe classes 
 Nu heb ik de sidebar voor Mobile gemaakt inclusief een kleine animatie voor de open en dicht button. De sidebar kan dus nu uitklappen wanneer de button word geclicked.
 
 ### Wat ga ik de komende tijd nog doen?(17-01)
-het goal is om de site voor desktop af te maken en eventueel een extra breakpoint to te voegen indien nodig. Daarnaast nog bugs fixen voor allebei mobile en desktop (en evt tablet).
+het goal is om de site voor desktop af te maken en eventueel een extra breakpoint to te voegen indien nodig. Daarnaast nog bugs fixen voor allebei mobile en desktop (en evt tablet). Ook is mijn doel om meer issues te maken wanneer ik meer progressie maak in het project zodat ik mijn code kan blijven verbeteren.
 
 ### Heb je nog hulp nodig?(17-01)
-Voor nu heb ik geen hulp nodig. Voor vragen kan ik zelf onderzoek doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer ik wel hulp nodig heb. Feedback is natuurlijk altijd welkom en bespreking over het project doe ik gedurende project met mijn groepsgenoten onderling.
+Voor nu heb ik geen hulp nodig. Voor vragen kan ik zelf onderzoek doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer ik wel hulp nodig heb. Feedback is natuurlijk altijd welkom en bespreking over het project doe ik gedurende project met mijn groepsgenoten onderling. Ook vragen en verwerken van issues is een belangerijk voor feedback.
