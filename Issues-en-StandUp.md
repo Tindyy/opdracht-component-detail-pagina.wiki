@@ -1,0 +1,22 @@
+## issues
+
+***
+
+https://github.com/Tindyy/opdracht-component-detail-pagina/issues/2
+
+Deze issue heb ik opgelost door een van de twee weg te halen.
+
+https://github.com/Tindyy/opdracht-component-detail-pagina/issues/3
+
+Deze issue heb ik opgelost door oude classnames te veranderen en nieuwe classes op dezelfde manier te namen.
+
+## StandUp
+***
+### Hoe ver ben ik? (17-01)
+Nu heb ik de sidebar voor Mobile gemaakt inclusief een kleine animatie voor de open en dicht button. De sidebar kan dus nu uitklappen wanneer de button word geclicked.
+
+### Wat ga ik de komende tijd nog doen?(17-01)
+het goal is om de site voor desktop af te maken en eventueel een extra breakpoint to te voegen indien nodig. Daarnaast nog bugs fixen voor allebei mobile en desktop (en evt tablet).
+
+### Heb je nog hulp nodig?(17-01)
+Voor nu heb ik geen hulp nodig. Voor vragen kan ik zelf onderzoek doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer ik wel hulp nodig heb. Feedback is natuurlijk altijd welkom en bespreking over het project doe ik gedurende project met mijn groepsgenoten onderling.
