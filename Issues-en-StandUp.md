@@ -25,8 +25,8 @@ Lesley:
 Zijn doel is ook om desktop versie beter te maken en onderzoeken of hij de dropdown menu werkend kan krijgen voor de tabs key zodat het meer accesible wordt.
 
 ### Heb je nog hulp nodig?(17-01)
-Voor nu heb ik geen hulp nodig. Voor vragen kan ik zelf onderzoek doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer ik wel hulp nodig heb. Feedback is natuurlijk altijd welkom en bespreking over het project doe ik gedurende project met mijn groepsgenoten onderling. Ook vragen en verwerken van issues is een belangerijk voor feedback.
+Voor nu heb ik zelf geen hulp nodig. Voor vragen hebben we besproken dat we zelf onderzoek kunnen doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer we wel hulp nodig hebben. Feedback is natuurlijk altijd welkom en bespreking over het project doen we gedurende project onderling. Ook vragen en verwerken van issues is een belangerijk voor feedback.
 
 Hoe ging de StandUp?
 
-We hebben goed naar elkaars progressie kunnen luisteren en daarnaast hebben we nog ideeën kunnen delen zoals dus het meer accessible maken van de dropdown menu doormiddel van de tabs key. 
+We hebben goed naar elkaars progressie kunnen luisteren en daarnaast hebben we nog ideeën kunnen delen zoals dus het meer accessible maken van de dropdown menu doormiddel van de tabs key. Daarnaast hebben we ook besproken wat we kunnen doen wanneer we vragen hebben. Patrick was vandaag afwezig dus we gaan hem nog even een update geven over de standUp.
