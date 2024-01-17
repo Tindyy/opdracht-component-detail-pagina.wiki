@@ -15,8 +15,18 @@ Deze issue heb ik opgelost door oude classnames te veranderen en nieuwe classes 
 ### Hoe ver ben ik? (17-01)
 Nu heb ik de sidebar voor Mobile gemaakt inclusief een kleine animatie voor de open en dicht button. De sidebar kan dus nu uitklappen wanneer de button word geclicked.
 
+Lesley:
+Heeft een dropdownmenu gemaakt voor mobile.
+
 ### Wat ga ik de komende tijd nog doen?(17-01)
 het goal is om de site voor desktop af te maken en eventueel een extra breakpoint to te voegen indien nodig. Daarnaast nog bugs fixen voor allebei mobile en desktop (en evt tablet). Ook is mijn doel om meer issues te maken wanneer ik meer progressie maak in het project zodat ik mijn code kan blijven verbeteren.
 
+Lesley: 
+Zijn doel is ook om desktop versie beter te maken en onderzoeken of hij de dropdown menu werkend kan krijgen voor de tabs key zodat het meer accesible wordt.
+
 ### Heb je nog hulp nodig?(17-01)
 Voor nu heb ik geen hulp nodig. Voor vragen kan ik zelf onderzoek doen, een jaargenoot/tweedejaars/docent benaderen, via de opdrachtgever zelf kunnen we nog in een groep van codeslack vragen stellen. Vele opties dus voor wanneer ik wel hulp nodig heb. Feedback is natuurlijk altijd welkom en bespreking over het project doe ik gedurende project met mijn groepsgenoten onderling. Ook vragen en verwerken van issues is een belangerijk voor feedback.
+
+Hoe ging de StandUp?
+
+We hebben goed naar elkaars progressie kunnen luisteren en daarnaast hebben we nog ideeën kunnen delen zoals dus het meer accessible maken van de dropdown menu doormiddel van de tabs key. 
