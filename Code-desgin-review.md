@@ -1,0 +1,16 @@
+Voor de code/design review heb ik bij verschillende klasgenoten issues ingeschoten op de manier die wij vandaag in het college hebben geleerd.
+
+Titel mag meer beschrijvend zijn dan 1 woord.
+Gebruik de code waarop je een issue inschiet. (copy lines of copy permalink).
+Provide een link naar een handige website met meer informatie over het onderwerp.
+
+Ik heb bij Tristan, Rukiya, en Issues ingeschoten.
+
+Rukiya:
+***
+
+https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/3
+
+Tistan
+
+***
