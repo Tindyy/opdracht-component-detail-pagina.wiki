@@ -1,4 +1,5 @@
 Voor de code/design review heb ik bij verschillende klasgenoten issues ingeschoten op de manier die wij vandaag in het college hebben geleerd.
+Zij hebben vrijwel geen JS gebruikt dus hierop heb ik ook niks ingeschoten.
 
 Titel mag meer beschrijvend zijn dan 1 woord.
 Gebruik de code waarop je een issue inschiet. (copy lines of copy permalink).
