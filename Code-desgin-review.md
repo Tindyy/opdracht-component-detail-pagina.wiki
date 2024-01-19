@@ -30,3 +30,6 @@ Latoya
 ***
 >css
 https://github.com/latoyaln/the-startup-responsive-interactieve-website/issues/2
+
+>html
+https://github.com/latoyaln/the-startup-responsive-interactieve-website/issues/3
