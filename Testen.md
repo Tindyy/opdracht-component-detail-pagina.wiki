@@ -19,9 +19,6 @@ _**Creeër een scenario.**_
 
 ### Proef-test 
 _**Proef-test scenario's op een echt persoon om onduidelijkheden aan te passen. Blijf proef-testen tot een duidelijk scenario.**_
-
-> hey
-
 ***
 
 
