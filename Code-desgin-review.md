@@ -5,7 +5,7 @@ Titel mag meer beschrijvend zijn dan 1 woord.
 Gebruik de code waarop je een issue inschiet. (copy lines of copy permalink).
 Provide een link naar een handige website met meer informatie over het onderwerp.
 
-Ik heb bij Tristan, Rukiya, en Issues ingeschoten.
+Ik heb bij Tristan, Rukiya, Latoya en Issues ingeschoten.
 
 Rukiya:
 ***
