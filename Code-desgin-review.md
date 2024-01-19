@@ -16,3 +16,10 @@ Tistan
 
 ***
 https://github.com/TristanKatte/the-startup-responsive-interactieve-website/issues/5
+
+Latoya
+
+***
+
+
+https://github.com/latoyaln/the-startup-responsive-interactieve-website/issues/2
