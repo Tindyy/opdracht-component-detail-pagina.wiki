@@ -9,17 +9,19 @@ Ik heb bij Tristan, Rukiya, Latoya en Issues ingeschoten.
 
 Rukiya:
 ***
-
+css
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/3
+hmtl
+https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4
 
 Tistan
 
 ***
+css
 https://github.com/TristanKatte/the-startup-responsive-interactieve-website/issues/5
 
 Latoya
 
 ***
-
-
+css
 https://github.com/latoyaln/the-startup-responsive-interactieve-website/issues/2
