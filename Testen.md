@@ -31,4 +31,5 @@ _**Blijf neutraal en beïnvloed gebruikers niet!,**_
 _**Beantwoord geen vragen. Je kan deze vragen wel terug stellen.**_
 
 ***
-> hey
+> Tips: X voor sluiten lijkt meer op een + om iets toe te kunnen voegen. Linkjes naar pagina's werken nog niet.
+> Tops: Het menu werkt en hoover is ook goed.
