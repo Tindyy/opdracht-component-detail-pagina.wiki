@@ -16,14 +16,17 @@ https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issu
 >hmtl
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4
 
-Tistan
+Tristan
 
 ***
-css
+>css
 https://github.com/TristanKatte/the-startup-responsive-interactieve-website/issues/5
+
+>html
+https://github.com/TristanKatte/the-startup-responsive-interactieve-website/issues/7
 
 Latoya
 
 ***
-css
+>css
 https://github.com/latoyaln/the-startup-responsive-interactieve-website/issues/2
