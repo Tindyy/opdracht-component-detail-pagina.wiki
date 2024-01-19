@@ -12,7 +12,7 @@ _**Maak user stories. Hierin staat een lijst met belangerijke dingen die gebruik
 ### Scenario
 _**Creeër een scenario.**_
 
-> De gebruiker wilt op mobile het menu kunnen openen en sluiten en zien op welke pagina ze zitten.
+> De gebruiker wilt op mobile het menu kunnen openen en sluiten en zien op welke pagina ze zitten/selecteren om te zien.
 
 ***
 
