@@ -9,9 +9,11 @@ Ik heb bij Tristan, Rukiya, Latoya en Issues ingeschoten.
 
 Rukiya:
 ***
-css
+>css
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/3
-hmtl
+
+
+>hmtl
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4
 
 Tistan
